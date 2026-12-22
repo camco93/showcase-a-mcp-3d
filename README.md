@@ -1,4 +1,4 @@
-# MCP로 3D 도구 제어
+# 3D 도구 작업 자동화
 
 소개용 리포입니다. 소스 코드와 세부 규칙은 포함하지 않습니다.
 
@@ -6,11 +6,12 @@
 - 가상 교량 시뮬레이터의 3D 장면을 사람이 편집기에서 손으로 만들어야 하는 문제
 
 ## 구성
-- Unreal 편집기를 MCP 서버로 AI 에이전트에 연결
+- Python 스크립트로 Unreal을 화면 없이 실행
+- Unreal 편집기의 MCP 서버 연결과 도구 목록 확인
 - Blender를 화면 없이 실행해 시설 형상 생성
 
 ## 결과
 - 창을 열지 않고 장면 가져오기·좌표 대조·레벨 구성·그림 출력까지 자동화
 
 ## 사용 기술
-MCP · Unreal Engine 5 · Blender · Three.js
+Python · Unreal Engine 5 · Blender · Three.js
